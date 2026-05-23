@@ -1,0 +1,16 @@
+.env
+.DS_Store
+*.swp
+*.swo
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local exploration artifacts
+*.html
+/tmp/
+/tags.json
+/files.json
+/commit.json
+/vers.html
